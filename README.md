@@ -1,11 +1,11 @@
-# @pamfilico/storage
+# pamfilico-python-storage
 
 S3-compatible object storage client for DigitalOcean Spaces.
 
 ## Installation
 
 ```bash
-pip install git+https://github.com/pamfilico/storage.git
+pip install git+https://github.com/pamfilico/pamfilico-python-storage.git
 ```
 
 ## Usage
