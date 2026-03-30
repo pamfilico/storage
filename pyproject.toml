@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "pamfilico-storage"
+version = "1.0.0"
+description = "S3-compatible object storage client for DigitalOcean Spaces"
+authors = ["Pamfilico"]
+readme = "README.md"
+packages = [{include = "pamfilico_storage", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+boto3 = ">=1.36.0"
+python-dotenv = ">=1.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
